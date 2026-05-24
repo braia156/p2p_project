@@ -1,0 +1,13 @@
+# Ignora absolutamente tudo por padrão
+*
+
+# Ignora pastas ocultas do sistema ou do Python
+.*/
+__pycache__/
+*.pyc
+
+# Abre exceções apenas para os 4 arquivos que você deseja subir
+!peer.py
+!gerar_arquivos.py
+!rodar_testes.sh
+!.gitignore
